@@ -9,3 +9,7 @@ On 24 new cases, the projected-input version used pre-edit information and chose
 For MiniDisc, the projected controller chose layer 20 and scale 0.65. The hidden answer margin moved from −4.69 to +6.63. A model could now authorize an edit by itself within the six proposals. Damage prediction became the next question.
 
 *Historical record. Labels and evaluation panels can change between milestones.*
+
+![Phase 13 · Independent choice · 1](figures/13-1.png)
+
+Source: master notebook, cells 67–70 (one-based). [Date provenance](README.md#dates).
