@@ -9,3 +9,11 @@ On 24 fresh subjects, the newly trained controller by itself skipped every edit.
 With the trained scorer and check, hidden neighbor accuracy fell from 82.3% to 57.8%. The high rewrite rate came at a substantial cost to related answers.
 
 *Historical record. Labels and evaluation panels can change between milestones.*
+
+![Phase 11 · Probe assistance · 1](figures/11-1.png)
+
+![Phase 11 · Probe assistance · 2](figures/11-2.png)
+
+![Phase 11 · Probe assistance · 3](figures/11-3.png)
+
+Source: master notebook, cells 59–62 (one-based). [Date provenance](README.md#dates).
