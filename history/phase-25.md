@@ -11,3 +11,52 @@ We tested the first 24 selected CounterFact subjects in test order. We also ran 
 On the 3,270 labeled BoolQ development items, adapting d1’s text head changed 11 answers. Five became correct and six became wrong, for a net loss of one. The Qwen capability check uses zero-shot answer-letter scoring on 70 previously unused MMLU-Pro questions, five per category, repeated after three isolated edits. These are local evaluations on published datasets. The small transfer panels cannot establish broad competence.
 
 *Historical record. Labels and evaluation panels can change between milestones.*
+
+### zsRE · 50 edits per policy
+
+| Policy | Edits | Strict | Harmful | Lost | Source | Rephrase | Locality |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Previous F | 50.0 | 0.0 | 0.0 | 0.0 | 27.7% | 27.2% | 30.3% |
+| Supervised d1 | 50.0 | 0.0 | 0.0 | 0.0 | 27.4% | 27.7% | 30.4% |
+| Offline bandit | 50.0 | 0.0 | 0.0 | 0.0 | 26.4% | 26.8% | 30.3% |
+| Preservation | 50.0 | 0.0 | 0.0 | 0.0 | 26.0% | 26.5% | 30.4% |
+| Online bandit | 50.0 | 0.0 | 0.0 | 0.0 | 26.8% | 26.8% | 30.3% |
+
+### zsRE · validation cutoffs
+
+| Policy | Edits | Strict | Harmful | Lost | Source | Rephrase | Locality |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Previous F | 0.0 | 0.0 | 0.0 | 0.0 | 24.0% | 24.3% | 30.3% |
+| Supervised d1 | 0.0 | 0.0 | 0.0 | 0.0 | 24.0% | 24.3% | 30.3% |
+| Offline bandit | 0.0 | 0.0 | 0.0 | 0.0 | 24.0% | 24.3% | 30.3% |
+| Preservation | 0.0 | 0.0 | 0.0 | 0.0 | 24.0% | 24.3% | 30.3% |
+| Online bandit | 0.0 | 0.0 | 0.0 | 0.0 | 24.0% | 24.3% | 30.3% |
+
+### Direct counts for the validation-selected checkpoint
+
+| Test | Denominator | Before | After |
+| --- | ---: | ---: | ---: |
+| CounterFact generated · original | 24 | 0 | 0 |
+| CounterFact generated · hidden | 24 | 0 | 0 |
+| MQuAKE · direct target | 20 | 0 | 4 |
+| MQuAKE · any wording | 20 | 0 | 0 |
+| MQuAKE · individual prompts | 60 | 0 | 0 |
+| BoolQ · d1 head | 3270 | 2409 | 2408 |
+| MMLU-Pro · repeated responses | 210 | 66 | 63 |
+
+MMLU-Pro changed by **-1.43 percentage points** across the three isolated edits. Qwen lost 3 previously correct responses and gained 0. All three losses came from one question, ID 4882, repeated across edits.
+
+| Edited subject | ID | Before / 70 | After / 70 | Lost | Gained |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mark Walters | 15018 | 22 | 21 | 1 | 0 |
+| Dargaud | 19139 | 22 | 21 | 1 | 0 |
+| Eva Ionesco | 13956 | 22 | 21 | 1 | 0 |
+
+| CounterFact+ · 1,600 prefixed prompts | Original | After matched selection |
+| --- | ---: | ---: |
+| native2101 | 63.8% | 60.9% |
+| oldF | 63.8% | 60.9% |
+
+![Phase 25 · Does the change transfer? · 1](figures/25-1.png)
+
+Source: master notebook, cells 154–155 (one-based). [Date provenance](README.md#dates).
