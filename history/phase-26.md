@@ -11,3 +11,18 @@ The distributed editor had the most strict successes, 8 of 24, and 13 harmful ed
 These adaptations examine principles from ROME, MEMIT, AlphaEdit and MEND. We used local reference statistics and training on this Qwen checkpoint. The numbers cannot be attributed to the authors’ full implementations.
 
 *Historical record. Labels and evaluation panels can change between milestones.*
+
+| Editor | Strict | Harmful | Lost | Source | Rephrase | Nearby |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| d1 · native2101 | 4 | 4 | 4 | 37.5% | 25.0% | 83.9% |
+| Previous F | 2 | 3 | 3 | 33.3% | 29.2% | 84.4% |
+| Direct SGD | 0 | 24 | 161 | 100.0% | 100.0% | 2.1% |
+| LoRA rank 4 | 0 | 24 | 165 | 100.0% | 100.0% | 0.0% |
+| Fitted rank one | 6 | 14 | 26 | 91.7% | 83.3% | 72.4% |
+| Distributed residual | 8 | 13 | 24 | 91.7% | 87.5% | 73.4% |
+| Null-space projection | 6 | 14 | 26 | 91.7% | 83.3% | 72.4% |
+| Learned gradient map | 0 | 24 | 164 | 100.0% | 100.0% | 0.5% |
+
+![Phase 26 · How do other editors compare? · 1](figures/26-1.png)
+
+Source: master notebook, cells 156–157 (one-based). [Date provenance](README.md#dates).
