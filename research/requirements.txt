@@ -1,0 +1,9 @@
+# Install the CUDA build of torch and torchvision first, as shown in README.md.
+# d1's published custom model uses the reference kernels in this release.
+transformers==5.19.0
+accelerate>=1.10,<2
+jupyterlab>=4.5,<5
+ipykernel>=7,<8
+nbclient>=0.10,<1
+nbformat>=5.10,<6
+matplotlib>=3.9,<4
